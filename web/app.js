@@ -80,7 +80,7 @@
     if (!lesson) {
       renderToc(null);
       renderHome();
-      document.title = "Claude Code 学习手册 · Agent Harness 课程";
+      document.title = "Learn Claude Code · Agent Harness 课程";
       return;
     }
     document.title = `${lesson.id.toUpperCase()} ${lesson.zh} · Agent Harness 课程`;

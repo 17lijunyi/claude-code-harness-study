@@ -1,8 +1,4 @@
-![Claude Code 学习手册：17 章实战，从循环到完整 Agent](docs/assets/cover.png?v=39d053b1be45)
-
-# Claude Code 学习手册
-
-亲手造一遍 Agent Harness，学会做 AI 产品判断。
+# Learn Claude Code：亲手造一遍 Agent Harness，学会做 AI 产品判断
 
 写给 AI 零基础的同学和准 AI 产品经理。
 
@@ -136,7 +132,7 @@
 
 ## 零基础学生使用流程（推荐 Mac）
 
-> **只想看课**：直接打开课程网页 <https://17lijunyi.github.io/claude-code-harness-study/>，每节课的讲解、图示、新增代码对比和运行回放都在里面，不用安装任何东西。想亲手运行代码，再按下面的步骤操作。
+> **只想看课**：直接打开课程网页 <https://hubooooooo.github.io/claude-code-harness-study/>，每节课的讲解、图示、新增代码对比和运行回放都在里面，不用安装任何东西。想亲手运行代码，再按下面的步骤操作。
 
 1. 打开项目 GitHub 页面，点右上角绿色 `Code` → `Download ZIP`，下载后解压。
 2. 进入解压后的文件夹，双击 `启动.command`。
@@ -169,7 +165,7 @@ python run.py
 如果你习惯用终端，也可以这样做：
 
 ```sh
-git clone https://github.com/17lijunyi/claude-code-harness-study
+git clone https://github.com/hubooooooo/claude-code-harness-study
 cd claude-code-harness-study
 
 # 自动装依赖 + 首次引导填 key + 菜单选择章节 s01–s17

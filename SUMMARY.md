@@ -1,7 +1,7 @@
 # 项目摘要
 
 ## 项目名称
-**Claude Code 学习手册：亲手造一遍 Agent Harness，学会做 AI 产品判断**
+**Learn Claude Code：亲手造一遍 Agent Harness，学会做 AI 产品判断**
 
 ## 项目定位
 一门写给 AI 零基础的同学和准 AI 产品经理的课程。

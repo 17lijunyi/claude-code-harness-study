@@ -1,4 +1,4 @@
-/* 课程阅读页：白底、黑灰文字，与项目封面一致的暖橙色强调。 */
+/* 视觉规范沿用课件母版（beijing-ai-pm-ppt）：白底、黑灰文字、绿色为唯一强调色。 */
 :root {
   --bg: #ffffff;
   --bg-soft: #f7f7f8;
@@ -8,9 +8,9 @@
   --text-secondary: #6b7280;
   --text-meta: #9a9a9a;
   --text-faint: #f0f0f2;
-  --accent: #d97757;
-  --accent-soft: #fff1e7;
-  --accent-ink: #975637;
+  --accent: #00e75e;
+  --accent-soft: #e6fdef;
+  --accent-ink: #047a35;
   --warn: #d93025;
   --warn-soft: #fdecea;
   --radius: 16px;
